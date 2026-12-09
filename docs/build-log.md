@@ -1,7 +1,6 @@
 # Build log
 
-## Enclosure CAD
+## 2026-12-9 — Initial Enclosure CAD Design 
 
-- Base and lid split down the middle.
-- The inner lid posts were getting in the way of the screws joining the base halves.
-- Assembly order is base halves, logic board, then lids. The seam screws only need to be accessible with the board out.
+- Designed enclosure CAD for the A1990 motherboard.
+- Split design for 3D printing, designed lid and ventilation. 
